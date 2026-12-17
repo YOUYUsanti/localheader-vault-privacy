@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; form-action 'none'; base-uri 'none';" />
+  <title>Privacy Policy — LocalHeader Vault</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --surface-subtle: #f1efe9;
+      --border: #e2e4e9;
+      --border-strong: #cbd0d9;
+      --text: #181a1f;
+      --muted: #5a606e;
+      --accent: #0f766e;
+      --accent-hover: #0c5f59;
+      --accent-soft: #ecfdf5;
+      --accent-border: #a7f3d0;
+      --on-accent: #ffffff;
+      --radius: 8px;
+      --radius-sm: 4px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 20px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    header.hero,
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .shield-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-sm);
+      background-color: var(--accent);
+      color: var(--on-accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .lang-jump {
+      display: inline-flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-jump a {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 4px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--accent-border);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-jump a:hover {
+      background-color: var(--accent);
+      color: var(--on-accent);
+    }
+
+    .lang-jump a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .summary-banner {
+      margin-top: 16px;
+      padding: 12px 16px;
+      background-color: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      color: var(--text);
+    }
+
+    .section-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      line-height: 1.35;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      background-color: var(--surface-subtle);
+      padding: 2px 6px;
+      border-radius: var(--radius-sm);
+      color: var(--accent-hover);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 13.5px;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 8px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--surface-subtle);
+      font-weight: 600;
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      margin-top: 4px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .wrap {
+        padding: 16px 12px 36px;
+      }
+      header.hero,
+      .card {
+        padding: 16px;
+      }
+      table,
+      thead,
+      tbody,
+      th,
+      td,
+      tr {
+        display: block;
+      }
+      thead {
+        display: none;
+      }
+      td {
+        border-bottom: none;
+        padding: 4px 0;
+      }
+      tr {
+        border-bottom: 1px solid var(--border);
+        padding: 8px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="shield-mark" aria-hidden="true">LH</span>
+          <span>LocalHeader Vault</span>
+        </div>
+        <nav class="lang-jump" aria-label="Language jump">
+          <a href="#en">English</a>
+          <a href="#zh">简体中文</a>
+        </nav>
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta tabular-nums">
+        Applies to: <strong>LocalHeader Vault — Zero-Telemetry HTTP Header Manager</strong> (Chrome, Microsoft Edge, Firefox MV3, v0.1.0)<br />
+        Effective Date: <strong>2026-12-18</strong> &middot; Standalone Zero-External-Request Document
+      </p>
+      <div class="summary-banner">
+        <strong>Plain-Language Summary:</strong> LocalHeader Vault collects <strong>zero</strong> personal data, zero analytics, and zero telemetry. Its extension manifest enforces <code>connect-src 'none'</code>, technically blocking the extension from making outbound network requests.
+      </div>
+    </header>
+
+    <section id="en" class="section-stack" aria-label="English Privacy Policy">
+      <article class="card">
+        <h2>1. Zero Data Collection &amp; Technical Enforcement</h2>
+        <p>
+          LocalHeader Vault is built strictly as an offline, client-side developer tool. We do <strong>not</strong> collect, transmit, sell, share, or analyze your browsing history, HTTP headers, API tokens, IP address, or usage telemetry.
+        </p>
+        <ul>
+          <li><strong>Content Security Policy (CSP):</strong> Both Chrome/Edge and Firefox Manifest V3 builds enforce <code>script-src 'self'; object-src 'self'; connect-src 'none';</code> on all extension pages.</li>
+          <li><strong>Zero Telemetry / Zero Analytics:</strong> The extension contains no analytics SDKs, no remote scripts, no <code>fetch()</code>/<code>XMLHttpRequest</code>/<code>WebSocket</code> calls, and no external error reporting.</li>
+          <li><strong>Firefox Data Collection Declaration:</strong> In accordance with Mozilla Add-ons policy, the Firefox manifest explicitly declares <code>data_collection_permissions.required: ["none"]</code>.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>2. Local Browser Storage &amp; Cryptography</h2>
+        <p>All user data created inside LocalHeader Vault remains exclusively on your local device inside your browser's sandboxed extension storage:</p>
+        <ul>
+          <li><strong><code>chrome.storage.local</code> (Key: <code>localheader_store_v1</code>):</strong> Stores your header profiles, rule definitions, UI language preference (<code>en</code> / <code>zh</code>), optional offline Pro license token, and—if initialized—your encrypted Secret Vault envelope.</li>
+          <li><strong><code>chrome.storage.session</code>:</strong> When you unlock the optional Local Secret Vault with your passphrase, decrypted sensitive header values are held temporarily in memory/session storage only and are cleared when the browser session ends or when you click <strong>Lock Vault</strong>.</li>
+          <li><strong>Local AES-GCM Encryption:</strong> Secret Vault encryption uses your browser's native Web Crypto API (<code>PBKDF2-SHA256</code> with <span class="tabular-nums">600,000</span> iterations + <span class="tabular-nums">256</span>-bit <code>AES-GCM</code>). Your passphrase is never stored and never leaves your device.</li>
+          <li><strong>Offline License Verification:</strong> Optional Pro license keys (<code>LHV1.&lt;payload&gt;.&lt;signature&gt;</code>) are verified locally using Web Crypto <code>Ed25519</code> signature verification against an embedded public key—with zero calls to any license server.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>3. Browser Permissions Explained</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission / Scope</th>
+              <th>Purpose &amp; Data Boundary</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>declarativeNetRequestWithHostAccess</code></td>
+              <td>Compiles and applies your configured request/response header rules locally in the browser network engine (session or dynamic rules). Modified headers are sent only to the destinations you explicitly target in your rules.</td>
+            </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>Saves your local profiles, encrypted vault envelope, language preference, and session-unlocked secrets solely on your device.</td>
+            </tr>
+            <tr>
+              <td><code>alarms</code></td>
+              <td>Runs local timers for optional TTL (Time-To-Live) Auto-Disable rules (e.g., disabling a Production profile after <span class="tabular-nums">15</span> minutes).</td>
+            </tr>
+            <tr>
+              <td><code>activeTab</code></td>
+              <td>Reads the active tab's HTTP(S) origin only when you explicitly click "Use Active Tab" in the UI for permission diagnostics. No background browsing tracking occurs.</td>
+            </tr>
+            <tr>
+              <td><code>host_permissions</code><br />(<code>http://127.0.0.1/*</code>, <code>http://localhost/*</code>)</td>
+              <td>Pre-authorized loopback origins for immediate local development debugging.</td>
+            </tr>
+            <tr>
+              <td><code>optional_host_permissions</code><br />(<code>http://*/*</code>, <code>https://*/*</code>)</td>
+              <td>Not granted at install time. Requested only when you explicitly grant host access for specific domains you wish to debug.</td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+
+      <article class="card">
+        <h2>4. Optional Pro Upgrades &amp; External Storefronts</h2>
+        <p>
+          LocalHeader Vault itself never connects to payment processors or license servers. If you choose to purchase an optional offline Pro license key through a third-party storefront (such as Mianbaoduo, Aifadian, or another developer-linked checkout page), any payment or order information you enter on that external website is governed solely by that storefront's own privacy policy.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>5. Your Control, Data Deletion &amp; Contact</h2>
+        <ul>
+          <li><strong>Export &amp; Redaction:</strong> You can export profiles at any time, including a Git-redacted JSON mode that strips sensitive header values into <code>{{ENV_HEADER_NAME}}</code> placeholders.</li>
+          <li><strong>Complete Deletion:</strong> Removing LocalHeader Vault from your browser, or clearing extension site/storage data in browser settings, permanently deletes all stored profiles, vault ciphertexts, and rules from your device.</li>
+          <li><strong>Contact:</strong> For privacy questions, security disclosures, or EU DSA / commercial inquiries, contact the developer at: <a href="mailto:whataboutdiubao@gmail.com"><code>whataboutdiubao@gmail.com</code></a>.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="zh" class="section-stack" aria-label="简体中文隐私政策">
+      <article class="card">
+        <h2>6. 简体中文隐私政策摘要（Chinese Summary）</h2>
+        <p>
+          <strong>核心承诺：</strong><code>LocalHeader Vault</code> 是一款物理零外联的纯本地开发者工具，不收集、不上传、不出售任何个人数据、浏览历史、HTTP 请求头或 API 凭据。
+        </p>
+        <ul>
+          <li><strong>技术级零外联保障：</strong>扩展页面强制执行 <code>connect-src 'none'</code> 内容安全策略，从浏览器内核层面阻断一切对外网络请求；Firefox 版本在 <code>manifest.json</code> 中明确声明 <code>data_collection_permissions: ["none"]</code>。</li>
+          <li><strong>纯本地存储与加密：</strong>配置数据保存在本地 <code>chrome.storage.local</code>（<code>localheader_store_v1</code>）；凭据保险库使用浏览器原生 Web Crypto API（<code>PBKDF2-SHA256</code> <span class="tabular-nums">60</span>万次迭代 + <code>AES-GCM</code>）加密，解锁后的明文仅暂存于 <code>chrome.storage.session</code>，关闭浏览器或点击锁定即清空。</li>
+          <li><strong>离线授权验签：</strong>可选的 Pro 激活码（<code>LHV1.…</code>）通过本地内置公钥执行 <code>Ed25519</code> 离线验签，不联网、不回传设备指纹。若您通过第三方平台（如面包多、爱发电）购买离线激活码，外部下单页面的信息处理适用对应收款平台的隐私政策。</li>
+          <li><strong>数据删除与联系：</strong>卸载本扩展或清除浏览器扩展存储即可彻底删除本机全部配置与密文数据。隐私与合规联系邮箱：<a href="mailto:whataboutdiubao@gmail.com"><code>whataboutdiubao@gmail.com</code></a>。</li>
+        </ul>
+      </article>
+    </section>
+
+    <footer class="tabular-nums">
+      LocalHeader Vault Privacy Policy &middot; Static Self-Contained Document (0 external requests, 0 scripts, 0 cookies)
+    </footer>
+  </main>
+</body>
+</html>
